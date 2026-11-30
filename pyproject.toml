@@ -13,6 +13,7 @@ classifiers = [
 ]
 dynamic = [ "version" ]
 dependencies = [
+  "destiny-deet",
   "dvc[ssh]>=3.67.1",
 ]
 
@@ -28,6 +29,7 @@ build.targets.wheel.packages = [ "src/ceesat_automated_critical_appraisal" ]
 
 [tool.uv]
 required-version = ">=0.13.6"
+sources.destiny-deet = { git = "https://github.com/destiny-evidence/data-extraction-evaluation-toolkit.git", rev = "feature/465-decisions-backend" }
 exclude-newer = "P5D"
 
 [tool.ruff]

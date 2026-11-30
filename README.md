@@ -6,7 +6,12 @@ Install dependencies and set up the development environment
 
 ```
 uv sync
-uv add -e .
+```
+
+## Using deet
+
+```
+uv run deet --help
 ```
 
 ## Development
