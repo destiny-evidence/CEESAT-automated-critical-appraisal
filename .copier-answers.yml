@@ -1,0 +1,10 @@
+_commit: v0.2.0
+_src_path: gh:pik-ecs/ecs-repo-template
+dvc_ts01_remote_path: /data/rd5/ecs/DVC/CEESAT-automated-critical-appraisal
+dvc_ts01_user: ''
+project_description: An evaluation of automated approaches to critical appraisal using
+    the CEESAT tool
+projectname: CEESAT-automated-critical-appraisal
+python_version: '3.13'
+use_dvc: true
+use_vscode: true

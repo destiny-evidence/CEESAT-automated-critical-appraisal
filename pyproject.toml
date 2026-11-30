@@ -1,0 +1,45 @@
+[build-system]
+build-backend = "hatchling.build"
+requires = [ "hatch-vcs", "hatchling" ]
+
+[project]
+name = "ceesat-automated-critical-appraisal"
+description = "An evaluation of automated approaches to critical appraisal using the CEESAT tool"
+requires-python = ">=3.13"
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+dynamic = [ "version" ]
+dependencies = [
+  "dvc[ssh]>=3.67.1",
+]
+
+[dependency-groups]
+dev = [
+  "ruff>=0.15.22",
+  "ty>=0.0.94",
+]
+
+[tool.hatch]
+version.source = "vcs"
+build.targets.wheel.packages = [ "src/ceesat_automated_critical_appraisal" ]
+
+[tool.uv]
+required-version = ">=0.13.6"
+exclude-newer = "P5D"
+
+[tool.ruff]
+force-exclude = true
+lint.select = [
+  "B",  # flake8-bugbear
+  "E",  # pycodestyle errors
+  "F",  # Pyflakes
+  "I",  # isort
+  "UP", # pyupgrade
+  "W",  # pycodestyle warnings
+]
+
+[tool.ty]
+environment.python-version = "3.13"
