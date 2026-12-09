@@ -13,3 +13,4 @@ venv/
 .dvc/tmp/
 .dvc/cache
 
+deet.log
