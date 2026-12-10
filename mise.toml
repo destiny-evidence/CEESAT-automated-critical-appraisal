@@ -4,4 +4,9 @@ uv = "0.13.10"
 
 [tasks.fetch]
 description = "Download the google drive data into data/raw"
-run = "fnox exec -- uv run python scripts/fetch_data.py"
+run = '''
+fnox exec -- sh -c '
+  for url in "$GDRIVE_1" "$GDRIVE_2"; do
+    uv run gdown --folder --continue --retries 3 -O data/raw/ "$url" || exit 1
+  done'
+'''
