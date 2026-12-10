@@ -14,3 +14,6 @@ venv/
 .dvc/cache
 
 deet.log
+
+mise.local.toml
+fnox.local.toml

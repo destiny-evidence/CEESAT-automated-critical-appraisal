@@ -1,0 +1,7 @@
+[tools]
+fnox = { version = "1.51.0", workflow = "release.yml" }
+uv = "0.13.10"
+
+[tasks.fetch]
+description = "Download the google drive data into data/raw"
+run = "fnox exec -- uv run python scripts/fetch_data.py"
