@@ -1,0 +1,10 @@
+# Azure Foundry resources for this project, created by `mise run foundry-setup`.
+subscription_id = "c1704217-8211-4494-acfa-827d3f56af08"
+location = "swedencentral"
+resource_group = "rg-ceesat-appraisal"
+account = "ceesat-appraisal"
+project = "ceesat-appraisal"
+tags = { Owner = "max.callaghan@pik-potsdam.de", Environment = "production", "Budget Code" = "destiny-evidence" }
+
+# Model deployments, each named after its model.
+deployments = ["gpt-6-luna"]

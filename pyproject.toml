@@ -19,6 +19,9 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+  "azure-identity>=1.27.1",
+  "azure-mgmt-cognitiveservices>=15",
+  "azure-mgmt-resource>=26",
   "gdown>=6.5.2",
   "ruff>=0.15.22",
   "ty>=0.0.94",

@@ -2,6 +2,9 @@
 fnox = { version = "1.51.0", workflow = "release.yml" }
 uv = "0.13.10"
 
+[env]
+AZURE_API_BASE = "https://ceesat-appraisal.cognitiveservices.azure.com/"
+
 [tasks.fetch]
 description = "Download the google drive data into data/raw"
 run = '''
@@ -10,3 +13,7 @@ fnox exec -- sh -c '
     uv run gdown --folder --continue --retries 3 -O data/raw/ "$url" || exit 1
   done'
 '''
+
+[tasks.foundry-setup]
+description = "Create the Azure Foundry resources described in config/azure.toml"
+run = "uv run python scripts/azure_setup.py config/azure.toml"
