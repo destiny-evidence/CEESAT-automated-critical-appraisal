@@ -1,7 +1,7 @@
 [core]
     no_scm = True
     analytics = false
-    remote = ts01
+    remote = azure
 ['remote "ts01"']
     url = ssh://ts01.pik-potsdam.de/data/rd5/ecs/DVC/CEESAT-automated-critical-appraisal
 ['remote "azure"']

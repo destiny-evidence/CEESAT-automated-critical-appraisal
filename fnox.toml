@@ -2,6 +2,7 @@ default_provider = "age"
 
 [providers.age]
 type = "age"
+key_file = "~/.ssh/id_ed25519"
 recipients = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJGE0QUW2CqfwANxZCCcXNGPM2RoMmwOqtXobEOl1vfm"]
 
 [secrets]

@@ -24,6 +24,7 @@ dev = [
   "azure-mgmt-resource>=26",
   "azure-mgmt-storage>=25.3",
   "gdown>=6.5.2",
+  "prek>=0.6.1",
   "ruff>=0.15.22",
   "ty>=0.0.94",
 ]
