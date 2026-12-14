@@ -8,9 +8,15 @@ dist/
 .venv/
 venv/
 
+data/*
+!data/*.dvc
+
 # DVC
 .dvc/config.local
 .dvc/tmp/
 .dvc/cache
 
 deet.log
+
+mise.local.toml
+fnox.local.toml

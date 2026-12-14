@@ -14,11 +14,17 @@ classifiers = [
 dynamic = [ "version" ]
 dependencies = [
   "destiny-deet",
-  "dvc[ssh]>=3.67.1",
+  "dvc[azure,ssh]>=3.67.1",
 ]
 
 [dependency-groups]
 dev = [
+  "azure-identity>=1.27.1",
+  "azure-mgmt-cognitiveservices>=15",
+  "azure-mgmt-resource>=26",
+  "azure-mgmt-storage>=25.3",
+  "gdown>=6.5.2",
+  "prek>=0.6.1",
   "ruff>=0.15.22",
   "ty>=0.0.94",
 ]
@@ -29,7 +35,7 @@ build.targets.wheel.packages = [ "src/ceesat_automated_critical_appraisal" ]
 
 [tool.uv]
 required-version = ">=0.13.6"
-sources.destiny-deet = { git = "https://github.com/destiny-evidence/data-extraction-evaluation-toolkit.git", rev = "feature/465-decisions-backend" }
+sources.destiny-deet = { git = "https://github.com/destiny-evidence/data-extraction-evaluation-toolkit.git", rev = "development" }
 exclude-newer = "P5D"
 
 [tool.ruff]
