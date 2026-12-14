@@ -57,6 +57,27 @@ fnox exec -- uv run dvc pull
 uv run deet --help
 ```
 
+## Branches and pull requests
+
+`main` is protected: changes reach it only through a pull request,
+and the pre-commit hooks refuse local commits to `main`.
+
+Start each piece of work on a new branch from an up-to-date `main`:
+
+```sh
+git switch main
+git pull
+git switch -c short-descriptive-name
+```
+
+Keep a branch to one topic, and open a pull request into `main` when it is ready.
+No approving review is required, but ask for one when the change affects other people's work,
+
+Delete the branch once the pull request is merged.
+
+Push DVC-tracked data before committing the `.dvc` files that point to it;
+the pre-commit hooks check this.
+
 ## Development
 
 Pre-commit hooks run code quality checks before each commit.
